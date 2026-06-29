@@ -1,0 +1,19 @@
+version = 1
+revision = 3
+requires-python = ">=3.11"
+
+[[package]]
+name = "ac-library-python"
+version = "0.0.1"
+source = { git = "https://github.com/not522/ac-library-python#27fdbb71cd0d566bdeb12746db59c9d908c6b5d5" }
+
+[[package]]
+name = "icpc"
+version = "0.1.0"
+source = { virtual = "." }
+dependencies = [
+    { name = "ac-library-python" },
+]
+
+[package.metadata]
+requires-dist = [{ name = "ac-library-python", git = "https://github.com/not522/ac-library-python" }]
